@@ -1,0 +1,251 @@
+iso3,iso2,country_name,region,subregion,latitude,longitude,currency_code,currency_name,is_eurozone,is_domestic,distance_to_pt_km
+ABW,AW,Aruba,Americas,Caribbean,12.5,-69.96666666,AWG,Aruban florin,false,false,6622.48
+AFG,AF,Afghanistan,Asia,Southern Asia,33.0,65.0,AFN,Afghan afghani,false,false,6527.12
+AGO,AO,Angola,Africa,Middle Africa,-12.5,18.5,AOA,Angolan kwanza,false,false,6377.98
+AIA,AI,Anguilla,Americas,Caribbean,18.25,-63.16666666,XCD,Eastern Caribbean dollar,false,false,5656.11
+ALA,AX,Åland Islands,Europe,Northern Europe,60.116667,19.9,EUR,Euro,true,false,3123.25
+ALB,AL,Albania,Europe,Southeast Europe,41.0,20.0,ALL,Albanian lek,false,false,2488.38
+AND,AD,Andorra,Europe,Southern Europe,42.5,1.5,EUR,Euro,true,false,990.51
+ARE,AE,United Arab Emirates,Asia,Western Asia,24.0,54.0,AED,United Arab Emirates dirham,false,false,6093.24
+ARG,AR,Argentina,Americas,South America,-34.0,-64.0,ARS,Argentine peso,false,false,9864.33
+ARM,AM,Armenia,Asia,Western Asia,40.0,45.0,AMD,Armenian dram,false,false,4583.2
+ASM,AS,American Samoa,Oceania,Polynesia,-14.33333333,-170.0,USD,United States dollar,false,false,16717.08
+ATA,AQ,Antarctica,Antarctic,,-90.0,0.0,,,false,false,14313.27
+ATF,TF,French Southern and Antarctic Lands,Antarctic,,-49.25,69.167,EUR,Euro,true,false,12426.82
+ATG,AG,Antigua and Barbuda,Americas,Caribbean,17.05,-61.8,XCD,Eastern Caribbean dollar,false,false,5617.43
+AUS,AU,Australia,Oceania,Australia and New Zealand,-27.0,133.0,AUD,Australian dollar,false,false,16277.75
+AUT,AT,Austria,Europe,Central Europe,47.33333333,13.33333333,EUR,Euro,true,false,2052.06
+AZE,AZ,Azerbaijan,Asia,Western Asia,40.5,47.5,AZN,Azerbaijani manat,false,false,4770.69
+BDI,BI,Burundi,Africa,Eastern Africa,-3.5,30.0,BIF,Burundian franc,false,false,6175.96
+BEL,BE,Belgium,Europe,Western Europe,50.83333333,4.0,EUR,Euro,true,false,1694.38
+BEN,BJ,Benin,Africa,Western Africa,9.5,2.25,XOF,West African CFA franc,false,false,3441.94
+BFA,BF,Burkina Faso,Africa,Western Africa,13.0,-2.0,XOF,West African CFA franc,false,false,2945.52
+BGD,BD,Bangladesh,Asia,Southern Asia,24.0,90.0,BDT,Bangladeshi taka,false,false,9104.78
+BGR,BG,Bulgaria,Europe,Southeast Europe,43.0,25.0,EUR,Euro,true,false,2889.71
+BHR,BH,Bahrain,Asia,Western Asia,26.0,50.55,BHD,Bahraini dinar,false,false,5680.75
+BHS,BS,Bahamas,Americas,Caribbean,24.25,-76.0,BSD,Bahamian dollar,false,false,6400.05
+BIH,BA,Bosnia and Herzegovina,Europe,Southeast Europe,44.0,18.0,BAM,Bosnia and Herzegovina convertible mark,false,false,2328.15
+BLM,BL,Saint Barthélemy,Americas,Caribbean,18.5,-63.41666666,EUR,Euro,true,false,5661.51
+SHN,SH,"Saint Helena, Ascension and Tristan da Cunha",Africa,Western Africa,-15.95,-5.72,GBP,Pound sterling,false,false,6089.7
+BLR,BY,Belarus,Europe,Eastern Europe,53.0,28.0,BYN,Belarusian ruble,false,false,3234.39
+BLZ,BZ,Belize,Americas,Central America,17.25,-88.75,BZD,Belize dollar,false,false,7933.21
+BMU,BM,Bermuda,Americas,North America,32.33333333,-64.75,BMD,Bermudian dollar,false,false,5005.59
+BOL,BO,Bolivia,Americas,South America,-17.0,-65.0,BOB,Bolivian boliviano,false,false,8490.83
+BES,BQ,Caribbean Netherlands,Americas,Caribbean,12.18,-68.25,USD,United States dollar,false,false,6497.44
+BRA,BR,Brazil,Americas,South America,-10.0,-55.0,BRL,Brazilian real,false,false,7200.73
+BRB,BB,Barbados,Americas,Caribbean,13.16666666,-59.53333333,BBD,Barbadian dollar,false,false,5691.68
+BRN,BN,Brunei,Asia,South-Eastern Asia,4.5,114.66666666,BND,Brunei dollar,false,false,12516.19
+BTN,BT,Bhutan,Asia,Southern Asia,27.5,90.5,BTN,Bhutanese ngultrum,false,false,8900.0
+BVT,BV,Bouvet Island,Antarctic,,-54.43333333,3.4,,,false,false,10427.52
+BWA,BW,Botswana,Africa,Southern Africa,-22.0,24.0,BWP,Botswana pula,false,false,7583.4
+CAF,CF,Central African Republic,Africa,Middle Africa,7.0,21.0,XAF,Central African CFA franc,false,false,4643.73
+CAN,CA,Canada,Americas,North America,60.0,-95.0,CAD,Canadian dollar,false,false,6144.3
+CCK,CC,Cocos (Keeling) Islands,Oceania,Australia and New Zealand,-12.5,96.83333333,AUD,Australian dollar,false,false,12251.62
+CHE,CH,Switzerland,Europe,Western Europe,47.0,8.0,CHF,Swiss franc,false,false,1667.27
+CHL,CL,Chile,Americas,South America,-30.0,-71.0,CLP,Chilean peso,false,false,9970.08
+CHN,CN,China,Asia,Eastern Asia,35.0,105.0,CNY,Chinese yuan,false,false,9385.78
+CIV,CI,Ivory Coast,Africa,Western Africa,8.0,-5.0,XOF,West African CFA franc,false,false,3441.21
+CMR,CM,Cameroon,Africa,Middle Africa,6.0,12.0,XAF,Central African CFA franc,false,false,4214.26
+COD,CD,DR Congo,Africa,Middle Africa,0.0,25.0,CDF,Congolese franc,false,false,5535.14
+COG,CG,Congo,Africa,Middle Africa,-1.0,15.0,XAF,Central African CFA franc,false,false,5059.12
+COK,CK,Cook Islands,Oceania,Polynesia,-21.23333333,-159.76666666,CKD,Cook Islands dollar,false,false,16606.86
+COL,CO,Colombia,Americas,South America,4.0,-72.0,COP,Colombian peso,false,false,7395.11
+COM,KM,Comoros,Africa,Eastern Africa,-12.16666666,44.25,KMF,Comorian franc,false,false,7912.17
+CPV,CV,Cape Verde,Africa,Western Africa,16.0,-24.0,CVE,Cape Verdean escudo,false,false,2912.66
+CRI,CR,Costa Rica,Americas,Central America,10.0,-84.0,CRC,Costa Rican colón,false,false,8004.22
+CUB,CU,Cuba,Americas,Caribbean,21.5,-80.0,CUP,Cuban peso,false,false,6910.02
+CUW,CW,Curaçao,Americas,Caribbean,12.116667,-68.933333,XCG,Caribbean guilder,false,false,6560.19
+CXR,CX,Christmas Island,Oceania,Australia and New Zealand,-10.5,105.66666666,AUD,Australian dollar,false,false,12880.69
+CYM,KY,Cayman Islands,Americas,Caribbean,19.5,-80.5,KYD,Cayman Islands dollar,false,false,7077.48
+CYP,CY,Cyprus,Europe,Southern Europe,35.0,33.0,EUR,Euro,true,false,3738.75
+CZE,CZ,Czechia,Europe,Central Europe,49.75,15.5,CZK,Czech koruna,false,false,2298.26
+DEU,DE,Germany,Europe,Western Europe,51.0,9.0,EUR,Euro,true,false,1966.77
+DJI,DJ,Djibouti,Africa,Eastern Africa,11.5,43.0,DJF,Djiboutian franc,false,false,5955.95
+DMA,DM,Dominica,Americas,Caribbean,15.41666666,-61.33333333,XCD,Eastern Caribbean dollar,false,false,5687.23
+DNK,DK,Denmark,Europe,Northern Europe,56.0,10.0,DKK,Danish krone,false,false,2384.71
+DOM,DO,Dominican Republic,Americas,Caribbean,19.0,-70.66666666,DOP,Dominican peso,false,false,6256.48
+DZA,DZ,Algeria,Africa,Northern Africa,28.0,3.0,DZD,Algerian dinar,false,false,1637.85
+ECU,EC,Ecuador,Americas,South America,-2.0,-77.5,USD,United States dollar,false,false,8294.21
+EGY,EG,Egypt,Africa,Northern Africa,27.0,30.0,EGP,Egyptian pound,false,false,3847.07
+ERI,ER,Eritrea,Africa,Eastern Africa,15.0,39.0,ERN,Eritrean nakfa,false,false,5374.4
+ESH,EH,Western Sahara,Africa,Northern Africa,24.5,-13.0,DZD,Algerian dinar,false,false,1622.7
+ESP,ES,Spain,Europe,Southern Europe,40.0,-4.0,EUR,Euro,true,false,464.03
+EST,EE,Estonia,Europe,Northern Europe,59.0,26.0,EUR,Euro,true,false,3351.52
+ETH,ET,Ethiopia,Africa,Eastern Africa,8.0,38.0,ETB,Ethiopian birr,false,false,5806.92
+FIN,FI,Finland,Europe,Northern Europe,64.0,26.0,EUR,Euro,true,false,3631.26
+FJI,FJ,Fiji,Oceania,Melanesia,-18.0,175.0,FJD,Fijian dollar,false,false,17676.27
+FLK,FK,Falkland Islands,Americas,South America,-51.75,-59.0,FKP,Falkland Islands pound,false,false,11159.84
+FRA,FR,France,Europe,Western Europe,46.0,2.0,EUR,Euro,true,false,1219.59
+FRO,FO,Faroe Islands,Europe,Northern Europe,62.0,-7.0,DKK,Danish krone,false,false,2592.47
+FSM,FM,Micronesia,Oceania,Micronesia,6.91666666,158.25,,,false,false,14775.82
+GAB,GA,Gabon,Africa,Middle Africa,-1.0,11.75,XAF,Central African CFA franc,false,false,4905.97
+GBR,GB,United Kingdom,Europe,Northern Europe,54.0,-2.0,GBP,British pound,false,false,1782.75
+GEO,GE,Georgia,Asia,Western Asia,42.0,43.5,GEL,lari,false,false,4404.37
+GGY,GG,Guernsey,Europe,Northern Europe,49.46666666,-2.58333333,GBP,British pound,false,false,1303.17
+GHA,GH,Ghana,Africa,Western Africa,8.0,-2.0,GHS,Ghanaian cedi,false,false,3490.14
+GIB,GI,Gibraltar,Europe,Southern Europe,36.13333333,-5.35,GIP,Gibraltar pound,false,false,441.32
+GIN,GN,Guinea,Africa,Western Africa,11.0,-10.0,GNF,Guinean franc,false,false,3083.76
+GLP,GP,Guadeloupe,Americas,Caribbean,16.25,-61.583333,EUR,Euro,true,false,5652.23
+GMB,GM,Gambia,Africa,Western Africa,13.46666666,-16.56666666,GMD,dalasi,false,false,2901.91
+GNB,GW,Guinea-Bissau,Africa,Western Africa,12.0,-15.0,XOF,West African CFA franc,false,false,3027.41
+GNQ,GQ,Equatorial Guinea,Africa,Middle Africa,2.0,10.0,XAF,Central African CFA franc,false,false,4522.61
+GRC,GR,Greece,Europe,Southern Europe,39.0,22.0,EUR,Euro,true,false,2683.06
+GRD,GD,Grenada,Americas,Caribbean,12.11666666,-61.66666666,XCD,Eastern Caribbean dollar,false,false,5944.5
+GRL,GL,Greenland,Americas,North America,72.0,-40.0,DKK,krone,false,false,4079.67
+GTM,GT,Guatemala,Americas,Central America,15.5,-90.25,GTQ,Guatemalan quetzal,false,false,8177.28
+GUF,GF,French Guiana,Americas,South America,4.0,-53.0,EUR,Euro,true,false,5869.48
+GUM,GU,Guam,Oceania,Micronesia,13.46666666,144.78333333,USD,United States dollar,false,false,13610.21
+GUY,GY,Guyana,Americas,South America,5.0,-59.0,GYD,Guyanese dollar,false,false,6254.85
+HKG,HK,Hong Kong,Asia,Eastern Asia,22.267,114.188,HKD,Hong Kong dollar,false,false,11029.06
+HMD,HM,Heard Island and McDonald Islands,Antarctic,,-53.1,72.51666666,,,false,false,12855.37
+HND,HN,Honduras,Americas,Central America,15.0,-86.5,HNL,Honduran lempira,false,false,7886.53
+HRV,HR,Croatia,Europe,Southeast Europe,45.16666666,15.5,EUR,Euro,true,false,2149.98
+HTI,HT,Haiti,Americas,Caribbean,19.0,-72.41666666,HTG,Haitian gourde,false,false,6408.26
+HUN,HU,Hungary,Europe,Central Europe,47.0,20.0,HUF,Hungarian forint,false,false,2529.04
+IDN,ID,Indonesia,Asia,South-Eastern Asia,-5.0,120.0,IDR,Indonesian rupiah,false,false,13680.53
+IMN,IM,Isle of Man,Europe,Northern Europe,54.25,-4.5,GBP,British pound,false,false,1761.79
+IND,IN,India,Asia,Southern Asia,20.0,77.0,INR,Indian rupee,false,false,8309.97
+IOT,IO,British Indian Ocean Territory,Africa,Eastern Africa,-6.0,71.5,USD,United States dollar,false,false,9619.86
+IRL,IE,Ireland,Europe,Northern Europe,53.0,-8.0,EUR,Euro,true,false,1590.0
+IRN,IR,Iran,Asia,Southern Asia,32.0,53.0,IRR,Iranian rial,false,false,5577.2
+IRQ,IQ,Iraq,Asia,Western Asia,33.0,44.0,IQD,Iraqi dinar,false,false,4764.06
+ISL,IS,Iceland,Europe,Northern Europe,65.0,-18.0,ISK,Icelandic króna,false,false,2978.07
+ISR,IL,Israel,Asia,Western Asia,31.47,35.13,ILS,Israeli new shekel,false,false,4067.12
+ITA,IT,Italy,Europe,Southern Europe,42.83333333,12.83333333,EUR,Euro,true,false,1899.8
+JAM,JM,Jamaica,Americas,Caribbean,18.25,-77.5,JMD,Jamaican dollar,false,false,6896.55
+JEY,JE,Jersey,Europe,Northern Europe,49.25,-2.16666666,GBP,British pound,false,false,1295.4
+JOR,JO,Jordan,Asia,Western Asia,31.0,36.0,JOD,Jordanian dinar,false,false,4164.01
+JPN,JP,Japan,Asia,Eastern Asia,36.0,138.0,JPY,Japanese yen,false,false,11047.46
+KAZ,KZ,Kazakhstan,Asia,Central Asia,48.0,68.0,KZT,Kazakhstani tenge,false,false,6057.25
+KEN,KE,Kenya,Africa,Eastern Africa,1.0,38.0,KES,Kenyan shilling,false,false,6361.67
+KGZ,KG,Kyrgyzstan,Asia,Central Asia,41.0,75.0,KGS,Kyrgyzstani som,false,false,6886.52
+KHM,KH,Cambodia,Asia,South-Eastern Asia,13.0,105.0,KHR,Cambodian riel,false,false,11096.98
+KIR,KI,Kiribati,Oceania,Micronesia,1.41666666,173.0,AUD,Australian dollar,false,false,15546.47
+KNA,KN,Saint Kitts and Nevis,Americas,Caribbean,17.33333333,-62.75,XCD,Eastern Caribbean dollar,false,false,5680.04
+KOR,KR,South Korea,Asia,Eastern Asia,37.0,127.5,KRW,South Korean won,false,false,10495.71
+UNK,XK,Kosovo,Europe,Southeast Europe,42.666667,21.166667,EUR,Euro,true,false,2578.12
+KWT,KW,Kuwait,Asia,Western Asia,29.5,45.75,KWD,Kuwaiti dinar,false,false,5080.06
+LAO,LA,Laos,Asia,South-Eastern Asia,18.0,105.0,LAK,Lao kip,false,false,10710.68
+LBN,LB,Lebanon,Asia,Western Asia,33.83333333,35.83333333,LBP,Lebanese pound,false,false,4027.36
+LBR,LR,Liberia,Africa,Western Africa,6.5,-9.5,LRD,Liberian dollar,false,false,3583.14
+LBY,LY,Libya,Africa,Northern Africa,25.0,17.0,LYD,Libyan dinar,false,false,2886.04
+LCA,LC,Saint Lucia,Americas,Caribbean,13.88333333,-60.96666666,XCD,Eastern Caribbean dollar,false,false,5761.65
+LIE,LI,Liechtenstein,Europe,Western Europe,47.26666666,9.53333333,CHF,Swiss franc,false,false,1784.38
+LKA,LK,Sri Lanka,Asia,Southern Asia,7.0,81.0,LKR,Sri Lankan rupee,false,false,9533.41
+LSO,LS,Lesotho,Africa,Southern Africa,-29.5,28.5,LSL,Lesotho loti,false,false,8531.08
+LTU,LT,Lithuania,Europe,Northern Europe,56.0,24.0,EUR,Euro,true,false,3100.32
+LUX,LU,Luxembourg,Europe,Western Europe,49.75,6.16666666,EUR,Euro,true,false,1722.95
+LVA,LV,Latvia,Europe,Northern Europe,57.0,25.0,EUR,Euro,true,false,3202.19
+MAC,MO,Macau,Asia,Eastern Asia,22.16666666,113.55,MOP,Macanese pataca,false,false,10993.91
+MAF,MF,Saint Martin,Americas,Caribbean,18.08333333,-63.95,EUR,Euro,true,false,5734.24
+MAR,MA,Morocco,Africa,Northern Africa,32.0,-5.0,MAD,Moroccan dirham,false,false,836.18
+MCO,MC,Monaco,Europe,Western Europe,43.73333333,7.4,EUR,Euro,true,false,1487.89
+MDA,MD,Moldova,Europe,Eastern Europe,47.0,29.0,MDL,Moldovan leu,false,false,3206.63
+MDG,MG,Madagascar,Africa,Eastern Africa,-20.0,47.0,MGA,Malagasy ariary,false,false,8760.2
+MDV,MV,Maldives,Asia,Southern Asia,3.25,73.0,MVR,Maldivian rufiyaa,false,false,9099.83
+MEX,MX,Mexico,Americas,North America,23.0,-102.0,MXN,Mexican peso,false,false,8668.86
+MHL,MH,Marshall Islands,Oceania,Micronesia,9.0,168.0,USD,United States dollar,false,false,14700.35
+MKD,MK,North Macedonia,Europe,Southeast Europe,41.83333333,22.0,MKD,denar,false,false,2649.48
+MLI,ML,Mali,Africa,Western Africa,17.0,-4.0,XOF,West African CFA franc,false,false,2466.53
+MLT,MT,Malta,Europe,Southern Europe,35.83333333,14.58333333,EUR,Euro,true,false,2117.29
+MMR,MM,Myanmar,Asia,South-Eastern Asia,22.0,98.0,MMK,Burmese kyat,false,false,9872.74
+MNE,ME,Montenegro,Europe,Southeast Europe,42.5,19.3,EUR,Euro,true,false,2425.32
+MNG,MN,Mongolia,Asia,Eastern Asia,46.0,105.0,MNT,Mongolian tögrög,false,false,8539.84
+MNP,MP,Northern Mariana Islands,Oceania,Micronesia,15.2,145.75,USD,United States dollar,false,false,13474.58
+MOZ,MZ,Mozambique,Africa,Eastern Africa,-18.25,35.0,MZN,Mozambican metical,false,false,7825.51
+MRT,MR,Mauritania,Africa,Western Africa,20.0,-12.0,MRU,Mauritanian ouguiya,false,false,2099.88
+MSR,MS,Montserrat,Americas,Caribbean,16.75,-62.2,XCD,Eastern Caribbean dollar,false,false,5671.48
+MTQ,MQ,Martinique,Americas,Caribbean,14.666667,-61.0,EUR,Euro,true,false,5710.28
+MUS,MU,Mauritius,Africa,Eastern Africa,-20.28333333,57.55,MUR,Mauritian rupee,false,false,9543.74
+MWI,MW,Malawi,Africa,Eastern Africa,-13.5,34.0,MWK,Malawian kwacha,false,false,7333.28
+MYS,MY,Malaysia,Asia,South-Eastern Asia,2.5,112.5,MYR,Malaysian ringgit,false,false,12501.87
+MYT,YT,Mayotte,Africa,Eastern Africa,-12.83333333,45.16666666,EUR,Euro,true,false,8033.66
+NAM,NA,Namibia,Africa,Southern Africa,-22.0,17.0,NAD,Namibian dollar,false,false,7280.7
+NCL,NC,New Caledonia,Oceania,Melanesia,-21.5,165.5,XPF,CFP franc,false,false,18032.88
+NER,NE,Niger,Africa,Western Africa,16.0,8.0,XOF,West African CFA franc,false,false,3029.15
+NFK,NF,Norfolk Island,Oceania,Australia and New Zealand,-29.03333333,167.95,AUD,Australian dollar,false,false,18904.9
+NGA,NG,Nigeria,Africa,Western Africa,10.0,8.0,NGN,Nigerian naira,false,false,3620.39
+NIC,NI,Nicaragua,Americas,Central America,13.0,-85.0,NIO,Nicaraguan córdoba,false,false,7889.12
+NIU,NU,Niue,Oceania,Polynesia,-19.03333333,-169.86666666,NZD,New Zealand dollar,false,false,17144.57
+NLD,NL,Netherlands,Europe,Western Europe,52.5,5.75,EUR,Euro,true,false,1912.51
+NOR,NO,Norway,Europe,Northern Europe,62.0,10.0,NOK,Norwegian krone,false,false,2897.46
+NPL,NP,Nepal,Asia,Southern Asia,28.0,84.0,NPR,Nepalese rupee,false,false,8358.53
+NRU,NR,Nauru,Oceania,Micronesia,-0.53333333,166.91666666,AUD,Australian dollar,false,false,15749.66
+NZL,NZ,New Zealand,Oceania,Australia and New Zealand,-41.0,174.0,NZD,New Zealand dollar,false,false,19646.43
+OMN,OM,Oman,Asia,Western Asia,21.0,57.0,OMR,Omani rial,false,false,6532.42
+PAK,PK,Pakistan,Asia,Southern Asia,30.0,70.0,PKR,Pakistani rupee,false,false,7104.34
+PAN,PA,Panama,Americas,Central America,9.0,-80.0,PAB,Panamanian balboa,false,false,7726.03
+PCN,PN,Pitcairn Islands,Oceania,Polynesia,-25.06666666,-130.1,NZD,New Zealand dollar,false,false,14338.17
+PER,PE,Peru,Americas,South America,-10.0,-76.0,PEN,Peruvian sol,false,false,8768.19
+PHL,PH,Philippines,Asia,South-Eastern Asia,13.0,122.0,PHP,Philippine peso,false,false,12349.72
+PLW,PW,Palau,Oceania,Micronesia,7.5,134.5,USD,United States dollar,false,false,13651.34
+PNG,PG,Papua New Guinea,Oceania,Melanesia,-6.0,147.0,PGK,Papua New Guinean kina,false,false,15656.65
+POL,PL,Poland,Europe,Central Europe,52.0,20.0,PLN,Polish złoty,false,false,2685.37
+PRI,PR,Puerto Rico,Americas,Caribbean,18.25,-66.5,USD,United States dollar,false,false,5943.36
+PRK,KP,North Korea,Asia,Eastern Asia,40.0,127.0,KPW,North Korean won,false,false,10191.27
+PRT,PT,Portugal,Europe,Southern Europe,39.5,-8.0,EUR,Euro,true,true,130.92
+PRY,PY,Paraguay,Americas,South America,-23.0,-58.0,PYG,Paraguayan guaraní,false,false,8541.71
+PSE,PS,Palestine,Asia,Western Asia,31.9,35.2,EGP,Egyptian pound,false,false,4053.98
+PYF,PF,French Polynesia,Oceania,Polynesia,-15.0,-140.0,XPF,CFP franc,false,false,14556.99
+QAT,QA,Qatar,Asia,Western Asia,25.5,51.25,QAR,Qatari riyal,false,false,5769.32
+REU,RE,Réunion,Africa,Eastern Africa,-21.15,55.5,EUR,Euro,true,false,9459.26
+ROU,RO,Romania,Europe,Southeast Europe,46.0,25.0,RON,Romanian leu,false,false,2894.61
+RUS,RU,Russia,Europe,Eastern Europe,60.0,100.0,RUB,Russian ruble,false,false,7289.24
+RWA,RW,Rwanda,Africa,Eastern Africa,-2.0,30.0,RWF,Rwandan franc,false,false,6042.73
+SAU,SA,Saudi Arabia,Asia,Western Asia,25.0,45.0,SAR,Saudi riyal,false,false,5255.77
+SDN,SD,Sudan,Africa,Northern Africa,15.0,30.0,SDG,Sudanese pound,false,false,4639.03
+SEN,SN,Senegal,Africa,Western Africa,14.0,-14.0,XOF,West African CFA franc,false,false,2790.18
+SGP,SG,Singapore,Asia,South-Eastern Asia,1.36666666,103.8,SGD,Singapore dollar,false,false,11875.91
+SGS,GS,South Georgia,Antarctic,,-54.5,-37.0,SHP,Saint Helena pound,false,false,10701.61
+SJM,SJ,Svalbard and Jan Mayen,Europe,Northern Europe,78.0,20.0,NOK,krone,false,false,4570.17
+SLB,SB,Solomon Islands,Oceania,Melanesia,-8.0,159.0,SBD,Solomon Islands dollar,false,false,16398.49
+SLE,SL,Sierra Leone,Africa,Western Africa,8.5,-11.5,SLE,Sierra Leonean leone,false,false,3368.85
+SLV,SV,El Salvador,Americas,Central America,13.83333333,-88.91666666,USD,United States dollar,false,false,8172.84
+SMR,SM,San Marino,Europe,Southern Europe,43.76666666,12.41666666,EUR,Euro,true,false,1881.23
+SOM,SO,Somalia,Africa,Eastern Africa,10.0,49.0,SOS,Somali shilling,false,false,6566.77
+SPM,PM,Saint Pierre and Miquelon,Americas,North America,46.83333333,-56.33333333,EUR,Euro,true,false,3894.17
+SRB,RS,Serbia,Europe,Southeast Europe,44.0,21.0,RSD,Serbian dinar,false,false,2567.53
+SSD,SS,South Sudan,Africa,Middle Africa,7.0,30.0,SSP,South Sudanese pound,false,false,5270.88
+STP,ST,São Tomé and Príncipe,Africa,Middle Africa,1.0,7.0,STN,São Tomé and Príncipe dobra,false,false,4505.0
+SUR,SR,Suriname,Americas,South America,4.0,-56.0,SRD,Surinamese dollar,false,false,6098.35
+SVK,SK,Slovakia,Europe,Central Europe,48.66666666,19.5,EUR,Euro,true,false,2534.06
+SVN,SI,Slovenia,Europe,Central Europe,46.11666666,14.81666666,EUR,Euro,true,false,2120.95
+SWE,SE,Sweden,Europe,Northern Europe,62.0,15.0,SEK,Swedish krona,false,false,3063.93
+SWZ,SZ,Eswatini,Africa,Southern Africa,-26.5,31.5,SZL,Swazi lilangeni,false,false,8393.07
+SXM,SX,Sint Maarten,Americas,Caribbean,18.033333,-63.05,XCG,Caribbean guilder,false,false,5660.11
+SYC,SC,Seychelles,Africa,Eastern Africa,-4.58333333,55.66666666,SCR,Seychellois rupee,false,false,8192.42
+SYR,SY,Syria,Asia,Western Asia,35.0,38.0,SYP,Syrian pound,false,false,4168.06
+TCA,TC,Turks and Caicos Islands,Americas,Caribbean,21.75,-71.58333333,USD,United States dollar,false,false,6166.48
+TCD,TD,Chad,Africa,Middle Africa,15.0,19.0,XAF,Central African CFA franc,false,false,3810.2
+TGO,TG,Togo,Africa,Western Africa,8.0,1.16666666,XOF,West African CFA franc,false,false,3568.56
+THA,TH,Thailand,Asia,South-Eastern Asia,15.0,100.0,THB,Thai baht,false,false,10550.87
+TJK,TJ,Tajikistan,Asia,Central Asia,39.0,71.0,TJS,Tajikistani somoni,false,false,6690.05
+TKL,TK,Tokelau,Oceania,Polynesia,-9.0,-172.0,NZD,New Zealand dollar,false,false,16293.89
+TKM,TM,Turkmenistan,Asia,Central Asia,40.0,60.0,TMT,Turkmenistan manat,false,false,5788.15
+TLS,TL,Timor-Leste,Asia,South-Eastern Asia,-8.83333333,125.91666666,USD,United States dollar,false,false,14446.5
+TON,TO,Tonga,Oceania,Polynesia,-20.0,-175.0,TOP,Tongan paʻanga,false,false,17529.82
+TTO,TT,Trinidad and Tobago,Americas,Caribbean,11.0,-61.0,TTD,Trinidad and Tobago dollar,false,false,5968.65
+TUN,TN,Tunisia,Africa,Northern Africa,34.0,9.0,TND,Tunisian dinar,false,false,1703.61
+TUR,TR,Türkiye,Asia,Western Asia,39.0,35.0,TRY,Turkish lira,false,false,3783.41
+TUV,TV,Tuvalu,Oceania,Polynesia,-8.0,178.0,AUD,Australian dollar,false,false,16524.94
+TWN,TW,Taiwan,Asia,Eastern Asia,23.5,121.0,TWD,New Taiwan dollar,false,false,11367.19
+TZA,TZ,Tanzania,Africa,Eastern Africa,-6.0,35.0,TZS,Tanzanian shilling,false,false,6734.45
+UGA,UG,Uganda,Africa,Eastern Africa,1.0,32.0,UGX,Ugandan shilling,false,false,5920.56
+UKR,UA,Ukraine,Europe,Eastern Europe,49.0,32.0,UAH,Ukrainian hryvnia,false,false,3441.87
+UMI,UM,United States Minor Outlying Islands,Americas,North America,19.3,166.633333,USD,United States dollar,false,false,13548.27
+URY,UY,Uruguay,Americas,South America,-33.0,-56.0,UYU,Uruguayan peso,false,false,9326.4
+USA,US,United States,Americas,North America,38.0,-97.0,USD,United States dollar,false,false,7329.53
+UZB,UZ,Uzbekistan,Asia,Central Asia,41.0,64.0,UZS,Uzbekistani soʻm,false,false,6056.4
+VAT,VA,Vatican City,Europe,Southern Europe,41.9,12.45,EUR,Euro,true,false,1859.15
+VCT,VC,Saint Vincent and the Grenadines,Americas,Caribbean,13.25,-61.2,XCD,Eastern Caribbean dollar,false,false,5825.49
+VEN,VE,Venezuela,Americas,South America,8.0,-66.0,VES,Venezuelan bolívar soberano,false,false,6602.19
+VGB,VG,British Virgin Islands,Americas,Caribbean,18.431383,-64.62305,USD,United States dollar,false,false,5769.8
+VIR,VI,United States Virgin Islands,Americas,Caribbean,18.35,-64.933333,USD,United States dollar,false,false,5801.77
+VNM,VN,Vietnam,Asia,South-Eastern Asia,16.16666666,107.83333333,VND,Vietnamese đồng,false,false,11068.11
+VUT,VU,Vanuatu,Oceania,Melanesia,-16.0,167.0,VUV,Vanuatu vatu,false,false,17460.56
+WLF,WF,Wallis and Futuna,Oceania,Polynesia,-13.3,-176.2,XPF,CFP franc,false,false,16914.43
+WSM,WS,Samoa,Oceania,Polynesia,-13.58333333,-172.33333333,WST,Samoan tālā,false,false,16767.77
+YEM,YE,Yemen,Asia,Western Asia,15.0,48.0,YER,Yemeni rial,false,false,6137.24
+ZAF,ZA,South Africa,Africa,Southern Africa,-29.0,24.0,ZAR,South African rand,false,false,8278.29
+ZMB,ZM,Zambia,Africa,Eastern Africa,-15.0,30.0,ZMW,Zambian kwacha,false,false,7227.79
+ZWE,ZW,Zimbabwe,Africa,Eastern Africa,-20.0,30.0,BWP,Botswana pula,false,false,7697.59
